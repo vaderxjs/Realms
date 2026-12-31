@@ -1,0 +1,3 @@
+{
+  "deploy": { "startCommand": "node run.js", "restartPolicyType": "ON_FAILURE" }
+}
